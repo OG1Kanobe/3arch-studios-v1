@@ -7,7 +7,7 @@ import {
   useTransform,
 } from 'framer-motion';
 
-const luxEase = [0.22, 1, 0.36, 1];
+const luxEase: [number, number, number, number] = [0.22, 1, 0.36, 1];
 
 export default function Home() {
   const [activeArch, setActiveArch] = useState(0);
