@@ -257,7 +257,7 @@ export default function Home() {
             and{' '}
             <span className="text-[#8C7356] italic">digital innovation</span>.
             We serve the discerning few who demand more than aesthetic—they
-            demand certainty."
+            demand certainty.&quot;
           </motion.p>
         </motion.div>
       </section>
@@ -596,7 +596,7 @@ export default function Home() {
           </h2>
           <p className="text-[#A6A6A6] max-w-2xl mx-auto mb-16 text-lg font-light leading-relaxed">
             Elite residential design begins with a conversation. Tell us about
-            your vision, and we'll reveal what&apos;s architecturally possible.
+            your vision, and we&apos;ll reveal what&apos;s architecturally possible.
           </p>
           <motion.button
             whileHover={{ scale: 1.05 }}
