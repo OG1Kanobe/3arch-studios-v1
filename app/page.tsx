@@ -253,8 +253,7 @@ export default function Home() {
             transition={{ delay: 0.3 }}
             className="text-3xl md:text-6xl font-light leading-[1.1] tracking-tight"
           >
-            "3Arch Studios exists at the intersection of{' '}
-            <span className="text-[#8C7356] italic">architectural rigor</span>{' '}
+            &quot;3Arch Studios exists at the intersection of <span className="text-[#8C7356] italic">architectural rigor</span>
             and{' '}
             <span className="text-[#8C7356] italic">digital innovation</span>.
             We serve the discerning few who demand more than aesthetic—they
@@ -514,7 +513,7 @@ export default function Home() {
               className="relative"
             >
               <div className="text-[#8C7356] text-8xl font-serif absolute -top-8 -left-4 opacity-20">
-                "
+              &quot;
               </div>
               <p className="text-2xl md:text-3xl font-light leading-relaxed mb-12 relative z-10">
                 {test.quote}
@@ -597,7 +596,7 @@ export default function Home() {
           </h2>
           <p className="text-[#A6A6A6] max-w-2xl mx-auto mb-16 text-lg font-light leading-relaxed">
             Elite residential design begins with a conversation. Tell us about
-            your vision, and we'll reveal what's architecturally possible.
+            your vision, and we'll reveal what&apos;s architecturally possible.
           </p>
           <motion.button
             whileHover={{ scale: 1.05 }}
